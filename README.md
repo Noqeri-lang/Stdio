@@ -1,6 +1,10 @@
-# noqeri-std-io
+# Stdio ()
 
-Part of the Noqeri project ecosystem.
+**Standard input/output.**
+
+## Overview
+
+Stdio provides standard input, output, error, buffering, and stream I/O facilities.
 
 ## License
 
