@@ -1,4 +1,4 @@
-# Stdio ()
+# Stdio (noqeri-std-io)
 
 **Standard input/output.**
 
